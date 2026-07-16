@@ -27,10 +27,9 @@
     <meta name="twitter:description" content="20-40% cost savings vs OEMs. IKTVA &amp; ICV aligned. Serving GCC markets.">
     <meta name="twitter:image" content="https://ethan-vibe-coding.github.io/ytt-mena-website/assets/images/hero-product.jpg">
     <meta name="linkedin:owner" content="YTT">
-    <link rel="icon" type="image/png" href="/favicon.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300;400;500;600;700;800&amp;family=Noto+Sans+SC:wght@300;400;500;600;700&amp;family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="assets/images/hero-product.jpg">
+    <!-- 非阻塞加载 Web 字体：加载失败时立即回退系统字体，不阻塞页面渲染 -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300;400;500;600;700;800&amp;family=Noto+Sans+SC:wght@300;400;500;600;700&amp;family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'">
     <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"Organization","name":"Jiangsu Yuantsing Turbine Technology (YTT)","alternateName":["YTT","江苏源清动力技术有限公司"],"url":"https://ytt-turbine.com","logo":"https://ytt-turbine.com/assets/logo.png","description":"Specialized high-tech manufacturer of gas turbine hot section components and MRO services.","foundingDate":"2019","address":{"@type":"PostalAddress","streetAddress":"25,000㎡ Modern Production Base","addressLocality":"Wuxi","addressRegion":"Jiangsu","addressCountry":"CN"},"contactPoint":{"@type":"ContactPoint","contactType":"Sales","availableLanguage":["English","Arabic","Chinese"]},"sameAs":["https://www.linkedin.com/company/ytt-turbine"],"knowsAbout":["Gas Turbine Blades","Hot Section Components","MRO Services","Thermal Barrier Coating","Precision Casting"]}
     </script>
@@ -176,6 +175,39 @@ body.show-ar .market-card{border-left:none;border-right:4px solid var(--accent)}
 .footer-social{display:flex;gap:12px}
 .footer-social a{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,0.06);display:flex;align-items:center;justify-content:center;transition:var(--transition)}
 .footer-social a:hover{background:var(--accent);color:var(--primary)}
+.legend{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;margin:-24px auto 48px;font-size:.8125rem;color:var(--text-light)}
+.legend-item{display:flex;align-items:center;gap:8px}
+.brand-group{margin-bottom:48px}
+.brand-header{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+.brand-bar{width:6px;height:26px;background:var(--accent);border-radius:3px;flex-shrink:0}
+.brand-header h3{font-size:1.25rem;font-weight:700;color:var(--primary);letter-spacing:.02em}
+.brand-header span{font-size:.875rem;color:var(--text-light)}
+.model-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.model-card{background:var(--white);border:1px solid var(--border);border-radius:var(--radius-lg);padding:24px;transition:var(--transition);display:flex;flex-direction:column}
+.model-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--accent)}
+.model-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}
+.model-type{font-size:.6875rem;font-weight:600;color:var(--text-light);text-transform:uppercase;letter-spacing:.06em;text-align:end}
+.model-name{font-size:1.375rem;font-weight:700;color:var(--primary);line-height:1.1}
+.model-power{font-size:1.125rem;font-weight:700;color:var(--accent);margin:4px 0 8px}
+.model-spec{font-size:.75rem;color:var(--text-light);line-height:1.55;margin-bottom:16px;min-height:2.9em}
+.chips-label{font-size:.6875rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--text-light);margin-bottom:8px;margin-top:auto}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:.75rem;font-weight:600;padding:4px 10px;border-radius:6px;line-height:1.2}
+.chip-blade{background:var(--primary);color:var(--white)}
+.chip-vane{background:rgba(201,169,110,0.12);border:1px solid var(--accent);color:#9A7B45}
+.sub-header{text-align:center;margin:72px 0 40px}
+.sub-header .section-label{margin-bottom:10px}
+.sub-title{font-size:1.75rem;font-weight:700;color:var(--primary)}
+.cap-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.cap-card{background:var(--bg);border:1px solid var(--border);border-radius:var(--radius-lg);padding:28px;transition:var(--transition)}
+.cap-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.cap-card h4{font-size:1.0625rem;font-weight:700;color:var(--primary);margin-bottom:16px;padding-bottom:12px;border-bottom:2px solid var(--accent)}
+.cap-card li{display:flex;gap:10px;padding:7px 0;font-size:.8125rem;color:var(--secondary);line-height:1.5;border-bottom:1px dashed var(--border)}
+.cap-card li:last-child{border-bottom:none}
+.cap-card li .cap-term{font-weight:700;color:var(--primary);white-space:nowrap;flex-shrink:0}
+[dir="rtl"] .model-card,[dir="rtl"] .cap-card,[dir="rtl"] .sub-header,[dir="rtl"] .legend{text-align:right}
+[dir="rtl"] .brand-header,[dir="rtl"] .model-top{flex-direction:row-reverse}
+[dir="rtl"] .cap-card li{flex-direction:row-reverse}
 .lang-en,.lang-ar,.lang-zh,.lang-en-block,.lang-ar-block,.lang-zh-block,.lang-en-inline,.lang-ar-inline,.lang-zh-inline{display:none}
 body.show-en .lang-en,body.show-en .lang-en-block{display:block}
 body.show-en span.lang-en,body.show-en .lang-en-inline{display:inline}
@@ -183,8 +215,8 @@ body.show-ar .lang-ar,body.show-ar .lang-ar-block{display:block}
 body.show-ar span.lang-ar,body.show-ar .lang-ar-inline{display:inline}
 body.show-zh .lang-zh,body.show-zh .lang-zh-block{display:block}
 body.show-zh span.lang-zh,body.show-zh .lang-zh-inline{display:inline}
-@media(max-width:1024px){.hero-inner,.about-grid,.contact-grid{grid-template-columns:1fr}.hero-visual{order:-1}.product-grid{grid-template-columns:repeat(2,1fr)}.cert-grid{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:768px){.section{padding:60px 0}.section-title{font-size:1.875rem}.hero-title{font-size:2.25rem}.stats-grid{grid-template-columns:repeat(2,1fr)}.product-grid{grid-template-columns:1fr}.cert-grid{grid-template-columns:1fr}.market-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr}.nav-links{display:none}.mobile-menu-btn{display:block}.contact-actions{flex-direction:column}}
+@media(max-width:1024px){.hero-inner,.about-grid,.contact-grid{grid-template-columns:1fr}.hero-visual{order:-1}.product-grid{grid-template-columns:repeat(2,1fr)}.cert-grid{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:1fr 1fr}.model-grid{grid-template-columns:repeat(2,1fr)}.cap-grid{grid-template-columns:1fr}}
+@media(max-width:768px){.section{padding:60px 0}.section-title{font-size:1.875rem}.hero-title{font-size:2.25rem}.stats-grid{grid-template-columns:repeat(2,1fr)}.product-grid{grid-template-columns:1fr}.cert-grid{grid-template-columns:1fr}.market-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr}.nav-links{display:none}.mobile-menu-btn{display:block}.contact-actions{flex-direction:column}.model-grid{grid-template-columns:1fr}.model-spec{min-height:0}.sub-header{margin:56px 0 32px}.sub-title{font-size:1.375rem}}
 </style>
 </head>
 
@@ -425,12 +457,349 @@ body.show-zh span.lang-zh,body.show-zh .lang-zh-inline{display:inline}
         <span class="lang-zh">产品组合</span>
       </h2>
       <p class="section-desc">
-        <span class="lang-en">Over 20 models, 100+ blade types, 30,000+ units delivered</span>
-        <span class="lang-ar">أكثر من 20 موديل، 100+ نوع ريشة، 30,000+ وحدة مُسلَّمة</span>
-        <span class="lang-zh">20+型号、100+叶片类型、30,000+交付</span>
+        <span class="lang-en">Full adaptation matrix covering SIEMENS, GE &amp; ANSALDO — 20+ models, 100+ blade types, 30,000+ units delivered</span>
+        <span class="lang-ar">مصفوفة توافق شاملة تغطي سيمنس وجنرال إلكتريك وأنسالدو — أكثر من 20 موديلاً، 100+ نوع ريشة، 30,000+ وحدة مُسلَّمة</span>
+        <span class="lang-zh">全面覆盖 SIEMENS / GE / ANSALDO 三大品牌 — 20+机型、100+叶片类型、30,000+件交付</span>
       </p>
     </div>
-    
+
+    <!-- LEGEND -->
+    <div class="legend">
+      <div class="legend-item">
+        <span class="chip chip-blade">TB</span>
+        <span>
+          <span class="lang-en">Turbine Blade</span>
+          <span class="lang-ar">ريشة توربين</span>
+          <span class="lang-zh">动叶</span>
+        </span>
+      </div>
+      <div class="legend-item">
+        <span class="chip chip-vane">TV</span>
+        <span>
+          <span class="lang-en">Turbine Vane</span>
+          <span class="lang-ar">لوحة توجيه</span>
+          <span class="lang-zh">静叶 / 导叶</span>
+        </span>
+      </div>
+      <div class="legend-item">
+        <span class="chip chip-blade">HPT / IPT</span>
+        <span>
+          <span class="lang-en">High / Intermediate Pressure Turbine</span>
+          <span class="lang-ar">توربينة عالية / متوسطة الضغط</span>
+          <span class="lang-zh">高压 / 中压透平</span>
+        </span>
+      </div>
+    </div>
+
+    <!-- SIEMENS GROUP -->
+    <div class="brand-group">
+      <div class="brand-header">
+        <div class="brand-bar"></div>
+        <h3>SIEMENS</h3>
+        <span>
+          <span class="lang-en">Siemens Series</span>
+          <span class="lang-ar">سلسلة سيمنس</span>
+          <span class="lang-zh">西门子系列</span>
+        </span>
+      </div>
+      <div class="model-grid">
+        <div class="model-card">
+          <div class="model-top">
+            <div class="product-tag">SIEMENS</div>
+            <div class="model-type">
+              <span class="lang-en">Heavy-Duty IGT</span>
+              <span class="lang-ar">توربينة غاز ثقيلة</span>
+              <span class="lang-zh">大型工业燃机</span>
+            </div>
+          </div>
+          <div class="model-name">SGT-4000F</div>
+          <div class="model-power">329–385 MW</div>
+          <div class="model-spec">
+            <span class="lang-en">Combined cycle 970 MW (2×1) · Efficiency 61–62% · 4-stage air-cooled turbine</span>
+            <span class="lang-ar">دورة مركبة 970 ميغاواط (2×1) · كفاءة 61–62% · توربينة مبردة بالهواء بـ4 مراحل</span>
+            <span class="lang-zh">联合循环 970 MW (2×1) · 效率 61–62% · 4级空气冷却透平</span>
+          </div>
+          <div class="chips-label">
+            <span class="lang-en">Compatible Components</span>
+            <span class="lang-ar">المكونات المتوافقة</span>
+            <span class="lang-zh">适配组件</span>
+          </div>
+          <div class="chips">
+            <span class="chip chip-blade">TB1</span><span class="chip chip-blade">TB2</span><span class="chip chip-blade">TB3</span><span class="chip chip-blade">TB4</span><span class="chip chip-vane">TV1</span><span class="chip chip-vane">TV2</span><span class="chip chip-vane">TV3</span><span class="chip chip-vane">TV4</span>
+          </div>
+        </div>
+        <div class="model-card">
+          <div class="model-top">
+            <div class="product-tag">SIEMENS</div>
+            <div class="model-type">
+              <span class="lang-en">Heavy-Duty IGT</span>
+              <span class="lang-ar">توربينة غاز ثقيلة</span>
+              <span class="lang-zh">大型工业燃机</span>
+            </div>
+          </div>
+          <div class="model-name">SGT-2000E</div>
+          <div class="model-power">171 MW</div>
+          <div class="model-spec">
+            <span class="lang-en">Combined cycle 505 MW (2×1) · Efficiency 52.5% · 4-stage turbine</span>
+            <span class="lang-ar">دورة مركبة 505 ميغاواط (2×1) · كفاءة 52.5% · توربينة بـ4 مراحل</span>
+            <span class="lang-zh">联合循环 505 MW (2×1) · 效率 52.5% · 4级透平</span>
+          </div>
+          <div class="chips-label">
+            <span class="lang-en">Compatible Components</span>
+            <span class="lang-ar">المكونات المتوافقة</span>
+            <span class="lang-zh">适配组件</span>
+          </div>
+          <div class="chips">
+            <span class="chip chip-blade">TB1</span><span class="chip chip-blade">TB2</span><span class="chip chip-blade">TB3</span><span class="chip chip-blade">TB4</span><span class="chip chip-vane">TV1</span><span class="chip chip-vane">TV2</span><span class="chip chip-vane">TV3</span><span class="chip chip-vane">TV4</span>
+          </div>
+        </div>
+        <div class="model-card">
+          <div class="model-top">
+            <div class="product-tag">SIEMENS</div>
+            <div class="model-type">
+              <span class="lang-en">Aero-Derivative</span>
+              <span class="lang-ar">مشتقة من الطيران</span>
+              <span class="lang-zh">航改型燃机</span>
+            </div>
+          </div>
+          <div class="model-name">RB211</div>
+          <div class="model-power">33.8–38 MW</div>
+          <div class="model-spec">
+            <span class="lang-en">Pressure ratio 22.1:1 · Offshore oil &amp; gas / pipeline boosting / distributed power</span>
+            <span class="lang-ar">نسبة ضغط 22.1:1 · نفط وغاز بحري / ضخ خطوط الأنابيب / طاقة موزعة</span>
+            <span class="lang-zh">压比 22.1:1 · 海上油气 / 管道增压 / 分布式发电</span>
+          </div>
+          <div class="chips-label">
+            <span class="lang-en">Compatible Components</span>
+            <span class="lang-ar">المكونات المتوافقة</span>
+            <span class="lang-zh">适配组件</span>
+          </div>
+          <div class="chips">
+            <span class="chip chip-blade">HPT Blade</span><span class="chip chip-blade">IPT Blade</span><span class="chip chip-vane">HPT Vane</span><span class="chip chip-vane">IPT Vane</span>
+          </div>
+        </div>
+        <div class="model-card">
+          <div class="model-top">
+            <div class="product-tag">SIEMENS</div>
+            <div class="model-type">
+              <span class="lang-en">Industrial GT</span>
+              <span class="lang-ar">توربينة غاز صناعية</span>
+              <span class="lang-zh">工业燃机</span>
+            </div>
+          </div>
+          <div class="model-name">SGT-100</div>
+          <div class="model-power">5.1–5.7 MW</div>
+          <div class="model-spec">
+            <span class="lang-en">Pressure ratio 14–15.6:1 · Industrial CHP / offshore platforms / pipeline boosting</span>
+            <span class="lang-ar">نسبة ضغط 14–15.6:1 · توليد مشترك صناعي / منصات بحرية / ضخ الأنابيب</span>
+            <span class="lang-zh">压比 14–15.6:1 · 工业热电联产 / 海上平台 / 管道增压</span>
+          </div>
+          <div class="chips-label">
+            <span class="lang-en">Compatible Components</span>
+            <span class="lang-ar">المكونات المتوافقة</span>
+            <span class="lang-zh">适配组件</span>
+          </div>
+          <div class="chips">
+            <span class="chip chip-blade">TB1</span><span class="chip chip-blade">TB2</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- GE GROUP -->
+    <div class="brand-group">
+      <div class="brand-header">
+        <div class="brand-bar"></div>
+        <h3>GE</h3>
+        <span>
+          <span class="lang-en">GE Series</span>
+          <span class="lang-ar">سلسلة جنرال إلكتريك</span>
+          <span class="lang-zh">通用电气系列</span>
+        </span>
+      </div>
+      <div class="model-grid">
+        <div class="model-card">
+          <div class="model-top">
+            <div class="product-tag">GE</div>
+            <div class="model-type">
+              <span class="lang-en">Heavy-Duty Frame</span>
+              <span class="lang-ar">فريم ثقيل</span>
+              <span class="lang-zh">大型工业燃机</span>
+            </div>
+          </div>
+          <div class="model-name">6B</div>
+          <div class="model-power">42–45 MW</div>
+          <div class="model-spec">
+            <span class="lang-en">Combined cycle 141 MW · Efficiency 52.4% · 3-stage turbine + 17-stage compressor</span>
+            <span class="lang-ar">دورة مركبة 141 ميغاواط · كفاءة 52.4% · توربينة 3 مراحل + ضاغطة 17 مرحلة</span>
+            <span class="lang-zh">联合循环 141 MW · 效率 52.4% · 3级透平 + 17级压气机</span>
+          </div>
+          <div class="chips-label">
+            <span class="lang-en">Compatible Components</span>
+            <span class="lang-ar">المكونات المتوافقة</span>
+            <span class="lang-zh">适配组件</span>
+          </div>
+          <div class="chips">
+            <span class="chip chip-blade">TB1</span><span class="chip chip-blade">TB2</span><span class="chip chip-vane">TV1</span><span class="chip chip-vane">TV2</span>
+          </div>
+        </div>
+        <div class="model-card">
+          <div class="model-top">
+            <div class="product-tag">GE</div>
+            <div class="model-type">
+              <span class="lang-en">Heavy-Duty Frame</span>
+              <span class="lang-ar">فريم ثقيل</span>
+              <span class="lang-zh">大型工业燃机</span>
+            </div>
+          </div>
+          <div class="model-name">9E</div>
+          <div class="model-power">125–135 MW</div>
+          <div class="model-spec">
+            <span class="lang-en">Combined cycle 205–218 MW · Efficiency 53–55% · 3-stage turbine</span>
+            <span class="lang-ar">دورة مركبة 205–218 ميغاواط · كفاءة 53–55% · توربينة 3 مراحل</span>
+            <span class="lang-zh">联合循环 205–218 MW · 效率 53–55% · 3级透平</span>
+          </div>
+          <div class="chips-label">
+            <span class="lang-en">Compatible Components</span>
+            <span class="lang-ar">المكونات المتوافقة</span>
+            <span class="lang-zh">适配组件</span>
+          </div>
+          <div class="chips">
+            <span class="chip chip-blade">TB1</span><span class="chip chip-blade">TB2</span><span class="chip chip-blade">TB3</span><span class="chip chip-vane">TV1</span>
+          </div>
+        </div>
+        <div class="model-card">
+          <div class="model-top">
+            <div class="product-tag">GE</div>
+            <div class="model-type">
+              <span class="lang-en">Heavy-Duty Frame</span>
+              <span class="lang-ar">فريم ثقيل</span>
+              <span class="lang-zh">大型工业燃机</span>
+            </div>
+          </div>
+          <div class="model-name">9F</div>
+          <div class="model-power">285–342 MW</div>
+          <div class="model-spec">
+            <span class="lang-en">Combined cycle 462–508 MW · Efficiency 59–60%+ · 3-stage turbine</span>
+            <span class="lang-ar">دورة مركبة 462–508 ميغاواط · كفاءة 59–60%+ · توربينة 3 مراحل</span>
+            <span class="lang-zh">联合循环 462–508 MW · 效率 59–60%+ · 3级透平</span>
+          </div>
+          <div class="chips-label">
+            <span class="lang-en">Compatible Components</span>
+            <span class="lang-ar">المكونات المتوافقة</span>
+            <span class="lang-zh">适配组件</span>
+          </div>
+          <div class="chips">
+            <span class="chip chip-blade">TB1</span>
+          </div>
+        </div>
+        <div class="model-card">
+          <div class="model-top">
+            <div class="product-tag">GE</div>
+            <div class="model-type">
+              <span class="lang-en">Light Industrial · Mech. Drive</span>
+              <span class="lang-ar">خفيفة · قيادة ميكانيكية</span>
+              <span class="lang-zh">轻型工业燃机 · 机械驱动</span>
+            </div>
+          </div>
+          <div class="model-name">MS5002E</div>
+          <div class="model-power">29–32 MW</div>
+          <div class="model-spec">
+            <span class="lang-en">Efficiency ~37% · 2-stage HP turbine + 2-stage power turbine · Pipeline / LNG plants</span>
+            <span class="lang-ar">كفاءة ~37% · توربينة عالية الضغط بمرحلتين + توربينة قدرة بمرحلتين · أنابيب / غاز مسال</span>
+            <span class="lang-zh">效率约 37% · 2级高压透平 + 2级动力涡轮 · 管道增压 / LNG工厂</span>
+          </div>
+          <div class="chips-label">
+            <span class="lang-en">Compatible Components</span>
+            <span class="lang-ar">المكونات المتوافقة</span>
+            <span class="lang-zh">适配组件</span>
+          </div>
+          <div class="chips">
+            <span class="chip chip-blade">TB1</span><span class="chip chip-blade">TB2</span><span class="chip chip-vane">TV1</span><span class="chip chip-vane">TV2</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ANSALDO GROUP -->
+    <div class="brand-group">
+      <div class="brand-header">
+        <div class="brand-bar"></div>
+        <h3>ANSALDO</h3>
+        <span>
+          <span class="lang-en">Ansaldo Series</span>
+          <span class="lang-ar">سلسلة أنسالدو</span>
+          <span class="lang-zh">安萨尔多系列</span>
+        </span>
+      </div>
+      <div class="model-grid">
+        <div class="model-card">
+          <div class="model-top">
+            <div class="product-tag">ANSALDO</div>
+            <div class="model-type">
+              <span class="lang-en">Heavy-Duty IGT</span>
+              <span class="lang-ar">توربينة غاز ثقيلة</span>
+              <span class="lang-zh">大型工业燃机</span>
+            </div>
+          </div>
+          <div class="model-name">AE94.3</div>
+          <div class="model-power">340 MW</div>
+          <div class="model-spec">
+            <span class="lang-en">Combined cycle 495 MW (1×1) · Efficiency 60.0–60.3% · 4-stage air-cooled turbine</span>
+            <span class="lang-ar">دورة مركبة 495 ميغاواط (1×1) · كفاءة 60.0–60.3% · توربينة مبردة بالهواء بـ4 مراحل</span>
+            <span class="lang-zh">联合循环 495 MW (1×1) · 效率 60.0–60.3% · 4级空气冷却透平</span>
+          </div>
+          <div class="chips-label">
+            <span class="lang-en">Compatible Components</span>
+            <span class="lang-ar">المكونات المتوافقة</span>
+            <span class="lang-zh">适配组件</span>
+          </div>
+          <div class="chips">
+            <span class="chip chip-blade">TB1</span><span class="chip chip-vane">TV1</span><span class="chip chip-vane">TV3</span><span class="chip chip-vane">TV4</span>
+          </div>
+        </div>
+        <div class="model-card">
+          <div class="model-top">
+            <div class="product-tag">ANSALDO</div>
+            <div class="model-type">
+              <span class="lang-en">Heavy-Duty IGT</span>
+              <span class="lang-ar">توربينة غاز ثقيلة</span>
+              <span class="lang-zh">大型工业燃机</span>
+            </div>
+          </div>
+          <div class="model-name">AE64.3</div>
+          <div class="model-power">~150 MW</div>
+          <div class="model-spec">
+            <span class="lang-en">Combined cycle 220–230 MW · Efficiency ~58% · 4-stage turbine · Distributed energy</span>
+            <span class="lang-ar">دورة مركبة 220–230 ميغاواط · كفاءة ~58% · توربينة بـ4 مراحل · طاقة موزعة</span>
+            <span class="lang-zh">联合循环 220–230 MW · 效率约 58% · 4级透平 · 分布式能源</span>
+          </div>
+          <div class="chips-label">
+            <span class="lang-en">Compatible Components</span>
+            <span class="lang-ar">المكونات المتوافقة</span>
+            <span class="lang-zh">适配组件</span>
+          </div>
+          <div class="chips">
+            <span class="chip chip-blade">TB1</span><span class="chip chip-blade">TB2</span><span class="chip chip-blade">TB3</span><span class="chip chip-vane">TV1</span><span class="chip chip-vane">TV2</span><span class="chip chip-vane">TV3</span><span class="chip chip-vane">TV4</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FEATURED COMPONENTS -->
+    <div class="sub-header">
+      <div class="section-label">
+        <span class="lang-en">FEATURED COMPONENTS</span>
+        <span class="lang-ar">مكونات مميزة</span>
+        <span class="lang-zh">典型组件与服务</span>
+      </div>
+      <h3 class="sub-title">
+        <span class="lang-en">Product Gallery</span>
+        <span class="lang-ar">معرض المنتجات</span>
+        <span class="lang-zh">产品实物</span>
+      </h3>
+    </div>
+
     <div class="product-grid">
       <div class="product-card">
         <img src="assets/images/product1.jpg" alt="SGT-4000F TB1 Turbine Blade" style="width:100%;height:100%;object-fit:cover;">
@@ -511,6 +880,64 @@ body.show-zh span.lang-zh,body.show-zh .lang-zh-inline{display:inline}
             <span class="lang-zh">荧光渗透、涡流检测、三坐标测量、剩余寿命预测</span>
           </p>
         </div>
+      </div>
+    </div>
+
+    <!-- CAPABILITIES -->
+    <div class="sub-header">
+      <div class="section-label">
+        <span class="lang-en">MANUFACTURING &amp; TESTING</span>
+        <span class="lang-ar">التصنيع والاختبار</span>
+        <span class="lang-zh">制造与检测</span>
+      </div>
+      <h3 class="sub-title">
+        <span class="lang-en">Advanced Process Capabilities</span>
+        <span class="lang-ar">قدرات تصنيعية متقدمة</span>
+        <span class="lang-zh">先进工艺能力</span>
+      </h3>
+    </div>
+
+    <div class="cap-grid">
+      <div class="cap-card">
+        <h4>
+          <span class="lang-en">Precision Manufacturing</span>
+          <span class="lang-ar">التصنيع الدقيق</span>
+          <span class="lang-zh">精密制造</span>
+        </h4>
+        <ul>
+          <li><span class="cap-term">MAEGERLE MFP 100/51</span><span><span class="lang-en">Swiss 5-axis creep-feed grinding</span><span class="lang-ar">تجليخ تغلغلي سويسري بـ5 محاور</span><span class="lang-zh">瑞士五轴缓进磨床</span></span></li>
+          <li><span class="cap-term">HELLER FP6000</span><span><span class="lang-en">5-axis machining · 8&mu;m positioning</span><span class="lang-ar">تصنيع بـ5 محاور · دقة 8 ميكرون</span><span class="lang-zh">五轴加工中心 · 定位精度8&mu;m</span></span></li>
+          <li><span class="cap-term">BLOHM MC610</span><span><span class="lang-en">Creep-feed grinding matrix</span><span class="lang-ar">مصفوفة تجليخ تغلغلي</span><span class="lang-zh">缓进磨削设备矩阵</span></span></li>
+          <li><span class="cap-term">DMG LASERTEC 100/50</span><span><span class="lang-en">Laser film-hole drilling</span><span class="lang-ar">حفر فتحات التبريد بالليزر</span><span class="lang-zh">激光气膜孔加工</span></span></li>
+          <li><span class="cap-term">中谷 E850</span><span><span class="lang-en">4-axis EDM shaping</span><span class="lang-ar">تشكيل بالتفريغ الكهربائي بـ4 محاور</span><span class="lang-zh">四轴电火花成型</span></span></li>
+          <li><span class="cap-term">SX / DS / EX</span><span><span class="lang-en">Single-crystal / DS / equiaxed investment casting</span><span class="lang-ar">صب دقيق: بلورة مفردة / تصلب موجه / محوري</span><span class="lang-zh">单晶 / 定向凝固 / 等轴晶精密铸造</span></span></li>
+        </ul>
+      </div>
+      <div class="cap-card">
+        <h4>
+          <span class="lang-en">Coating &amp; Surface Engineering</span>
+          <span class="lang-ar">الطلاء وهندسة الأسطح</span>
+          <span class="lang-zh">涂层与表面工程</span>
+        </h4>
+        <ul>
+          <li><span class="cap-term">HVOF</span><span><span class="lang-en">MCrAlY metallic bond coat</span><span class="lang-ar">طبقة ربط معدنية MCrAlY</span><span class="lang-zh">MCrAlY 金属粘结层</span></span></li>
+          <li><span class="cap-term">APS</span><span><span class="lang-en">YSZ ceramic thermal barrier coating</span><span class="lang-ar">طلاء حاجز حراري سيراميكي YSZ</span><span class="lang-zh">YSZ 陶瓷热障涂层</span></span></li>
+          <li><span class="cap-term">PACK / CVD / Slurry</span><span><span class="lang-en">Al / Cr-Al diffusion coatings</span><span class="lang-ar">طلاءات انتشار Al / Cr-Al</span><span class="lang-zh">Al / Cr-Al 扩散渗层</span></span></li>
+          <li><span class="cap-term">Laser + Film</span><span><span class="lang-en">Hybrid cooling · efficiency +30%</span><span class="lang-ar">تبريد مركب · كفاءة +30%</span><span class="lang-zh">复合冷却 · 效率提升30%</span></span></li>
+        </ul>
+      </div>
+      <div class="cap-card">
+        <h4>
+          <span class="lang-en">Testing &amp; Laboratory</span>
+          <span class="lang-ar">الاختبار والمختبر</span>
+          <span class="lang-zh">检测与实验室</span>
+        </h4>
+        <ul>
+          <li><span class="cap-term">CMM / GOM</span><span><span class="lang-en">Dimensional &amp; blue-light scanning</span><span class="lang-ar">قياس الأبعاد والمسح بالضوء الأزرق</span><span class="lang-zh">三坐标 / 蓝光扫描尺寸检测</span></span></li>
+          <li><span class="cap-term">FPI / ET / XRF</span><span><span class="lang-en">Full-scope non-destructive testing</span><span class="lang-ar">فحص غير مدمر شامل</span><span class="lang-zh">荧光 / 涡流 / 光谱无损检测</span></span></li>
+          <li><span class="cap-term">Metallography</span><span><span class="lang-en">Microstructure &amp; mechanical testing</span><span class="lang-ar">تحليل معدني واختبارات ميكانيكية</span><span class="lang-zh">金相分析与力学试验</span></span></li>
+          <li><span class="cap-term">Flow Test</span><span><span class="lang-en">Air flow &amp; water through-hole inspection</span><span class="lang-ar">اختبار تدفق الهواء وفحص فتحات المياه</span><span class="lang-zh">流量与通水孔检测</span></span></li>
+        </ul>
       </div>
     </div>
   </div>
